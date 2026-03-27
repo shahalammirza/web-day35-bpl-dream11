@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "name": "Virat Kohli",
+    "image": "https://i.ibb.co.com/673Z3327/images.webp",
+    "type": "Batsman",
+    "rating": 9.5,
+    "bat_style": "Right-hand bat",
+    "bowling_style": "Right-arm medium",
+    "country": "India",
+    "price": 120000
+  },
+  {
+    "id": 2,
+    "name": "Babar Azam",
+    "image": "https://i.ibb.co.com/673Z3327/images.webp",
+    "type": "Batsman",
+    "rating": 9.3,
+    "bat_style": "Right-hand bat",
+    "bowling_style": "Right-arm offbreak",
+    "country": "Pakistan",
+    "price": 110000
+  },
+  {
+    "id": 3,
+    "name": "Ben Stokes",
+    "image": "https://i.ibb.co.com/673Z3327/images.webp",
+    "type": "All-rounder",
+    "rating": 9.0,
+    "bat_style": "Left-hand bat",
+    "bowling_style": "Right-arm fast-medium",
+    "country": "England",
+    "price": 115000
+  },
+  {
+    "id": 4,
+    "name": "Jasprit Bumrah",
+    "image": "https://i.ibb.co.com/673Z3327/images.webp",
+    "type": "Bowler",
+    "rating": 9.2,
+    "bat_style": "Right-hand bat",
+    "bowling_style": "Right-arm fast",
+    "country": "India",
+    "price": 105000
+  },
+  {
+    "id": 5,
+    "name": "Shakib Al Hasan",
+    "image": "https://i.ibb.co.com/673Z3327/images.webp",
+    "type": "All-rounder",
+    "rating": 9.4,
+    "bat_style": "Left-hand bat",
+    "bowling_style": "Left-arm orthodox spin",
+    "country": "Bangladesh",
+    "price": 100000
+  }
+]
